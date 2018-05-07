@@ -21,3 +21,7 @@
 1. 进度相关 [github链接](https://github.com/zyascend/AndroidAnimationDemo)
 
 ![](https://camo.githubusercontent.com/74be547dbb80eef16e0ef4c92db2731f437d5992/687474703a2f2f7777332e73696e61696d672e636e2f6d773639302f38356133306631646a773166396d31396e657236776732306265306877776b622e676966)
+
+1. 布局进度 [github链接](https://github.com/lmjssjj/ShimmerLayout)
+
+![](https://github.com/lmjssjj/ShimmerLayout/raw/master/shimmerlayout.gif?raw=true)
