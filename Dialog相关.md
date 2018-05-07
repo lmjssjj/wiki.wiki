@@ -9,3 +9,7 @@
 1. 一个点的进度对话框[github链接](https://github.com/dante198406/SpotsDialog)
 
 ![](https://camo.githubusercontent.com/d8108413298d70047f52cff9ac05603a5fd51988/687474703a2f2f332e62702e626c6f6773706f742e636f6d2f2d6c3155765657694d5341672f564c61355a6657346444492f41414141414141414e54632f7273576f755f71623042632f733332302f593648615453772e676966)
+
+1. 动画进度 [github链接](https://github.com/lmjssjj/AndroidLoadingAnimation)
+
+![](https://github.com/guohuanwen/AndroidLoadingAnimation/raw/master/screenshots/taiji1.gif)
