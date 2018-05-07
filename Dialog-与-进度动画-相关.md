@@ -25,3 +25,7 @@
 1. 布局进度 [github链接](https://github.com/lmjssjj/ShimmerLayout)
 
 ![](https://github.com/lmjssjj/ShimmerLayout/raw/master/shimmerlayout.gif?raw=true)
+
+1. 加载动画 [github链接](https://github.com/nntuyen/mkloader)
+
+![](https://github.com/nntuyen/mkloader/raw/master/screenshot/screenshot.gif)
