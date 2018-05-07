@@ -13,3 +13,11 @@
 1. 动画进度 [github链接](https://github.com/lmjssjj/AndroidLoadingAnimation)
 
 ![](https://github.com/guohuanwen/AndroidLoadingAnimation/raw/master/screenshots/taiji1.gif)
+
+1. LoadingDrawable [github链接](https://github.com/lmjssjj/LoadingDrawable)
+
+![](https://raw.githubusercontent.com/dinuscxj/LoadingDrawable/master/Preview/ShapeChangeDrawable.gif)
+
+1. 进度相关 [github链接](https://github.com/zyascend/AndroidAnimationDemo)
+
+![](https://camo.githubusercontent.com/74be547dbb80eef16e0ef4c92db2731f437d5992/687474703a2f2f7777332e73696e61696d672e636e2f6d773639302f38356133306631646a773166396d31396e657236776732306265306877776b622e676966)
