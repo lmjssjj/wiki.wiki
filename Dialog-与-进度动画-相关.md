@@ -26,6 +26,10 @@
 
 ![](https://github.com/lmjssjj/ShimmerLayout/raw/master/shimmerlayout.gif?raw=true)
 
+1. 布局动画 [github链接](https://github.com/sharish/ShimmerRecyclerView)
+
+![](https://github.com/sharish/ShimmerRecyclerView/raw/master/screenshots/list_demo.gif)
+
 1. 加载动画 [github链接](https://github.com/nntuyen/mkloader)
 
 ![](https://github.com/nntuyen/mkloader/raw/master/screenshot/screenshot.gif)
